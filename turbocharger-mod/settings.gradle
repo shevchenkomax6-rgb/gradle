@@ -1,0 +1,19 @@
+pluginManagement {
+    repositories {
+        maven { url "https://maven.fabricmc.net/" }
+        maven { url "https://maven.minecraftforge.net/" }
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+dependencyResolutionManagement {
+    repositories {
+        maven { url "https://maven.fabricmc.net/" }
+        maven { url "https://libraries.minecraft.net/" }
+        maven { url "https://maven.minecraftforge.net/" }
+        mavenCentral()
+    }
+}
+
+rootProject.name = "turbocharger-mod"

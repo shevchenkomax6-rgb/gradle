@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "turbomod",
+  "version": "1.0.0",
+  "name": "Turbocharger Mod",
+  "description": "Тримай турбіну — набирай швидкість!",
+  "authors": ["Player"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.turbomod.TurboMod"],
+    "client": ["com.turbomod.TurboModClient"]
+  },
+  "mixins": ["turbomod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*",
+    "minecraft": "~1.20.1",
+    "java": ">=17"
+  }
+}
